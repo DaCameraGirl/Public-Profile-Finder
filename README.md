@@ -1,4 +1,39 @@
+<p align="center">
+  <img src="docs/readme-banner.svg" alt="Public Profile Finder — An app to set your mind at ease — search and review public profile signals safely." width="720" />
+</p>
 
+<p align="center">
+  <strong>An app to set your mind at ease — search and review public profile signals safely.</strong>
+</p>
+
+<p align="center">
+  <a href="https://dacameragirl.github.io/Public-Profile-Finder/"><img src="https://img.shields.io/badge/Live-GitHub%20Pages-33d69f?style=for-the-badge&logo=github&logoColor=white" alt="Live demo" /></a>
+  <a href="https://github.com/DaCameraGirl/Public-Profile-Finder"><img src="https://img.shields.io/badge/Code-GitHub-58a6ff?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/deploy-GitHub Pages-000000?style=flat-square&logo=github&logoColor=white" alt="deploy-GitHub Pages" />
+  <img src="https://img.shields.io/badge/privacy-conscious-58a6ff?style=flat-square" alt="privacy-conscious" />
+</p>
+
+### Languages
+
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-85%25-F7DF1E?style=flat-square&logo=javascript&logoColor=111" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/CSS-9%25-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/HTML-6%25-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+</p>
+
+### Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Browser-app-58a6ff?style=flat-square" alt="Browser-app" />
+  <img src="https://img.shields.io/badge/GitHub Pages-live-33d69f?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages-live" />
+</p>
+
+<p align="center">
+  Built by <strong>Angela Hudson</strong> · <a href="https://github.com/DaCameraGirl">DaCameraGirl</a>
+</p>
 # 🟩🟪🟥 **████ PUBLIC PROFILE FINDER ████**  
 ### *“Trust the signals. Not the shadows.”*  
 ```
@@ -165,4 +200,3 @@ Data Analytics • AI • GitHub Dev
 ```
 
 ---
-
